@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91蘑菇制工厂_菌菇培育基地_蘑菇加工与鲜菇供应</title>
+<meta name="description" content="91蘑菇制工厂专注菌菇培育、鲜菇供应与蘑菇制品加工，自有标准化车间与冷链配送，提供菌棒定制、研学参观与品牌合作服务，品质可溯源。">
+<meta name="keywords" content="91蘑菇制工厂,菌菇培育基地,蘑菇加工,鲜菇供应,菌棒定制">
+<meta name="author" content="91蘑菇制工厂">
+<meta name="theme-color" content="#2f6b4f">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="91蘑菇制工厂_菌菇培育基地_蘑菇加工与鲜菇供应">
+<meta property="og:description" content="91蘑菇制工厂专注菌菇培育、鲜菇供应与蘑菇制品加工，自有标准化车间与冷链配送，提供菌棒定制、研学参观与品牌合作服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2f6b4f;
+  --primary-dark:#1f4a36;
+  --primary-light:#e6f1eb;
+  --accent:#d98b3a;
+  --accent-light:#fdf1e3;
+  --ink:#1d2b26;
+  --ink-soft:#4a5c54;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --line:#dbe6e0;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,74,54,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--primary-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.02em;
+  color:var(--primary-dark);white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--primary-dark)}
+.logo .mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;
+  border-radius:50% 50% 46% 46%;
+  background:radial-gradient(circle at 34% 30%,#4c9a72,#2f6b4f 68%);
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.18);
+  position:relative;
+}
+.logo .mark::after{
+  content:"";position:absolute;left:50%;bottom:-5px;transform:translateX(-50%);
+  width:.42rem;height:.62rem;background:#f3e6cf;border-radius:0 0 4px 4px;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .72rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--primary-light);color:var(--primary-dark);text-decoration:none;
+}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--primary-dark)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1f4a36 0%,#2f6b4f 52%,#3f8262 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(circle at 88% 18%,rgba(217,139,58,.30),transparent 46%),
+                   radial-gradient(circle at 12% 86%,rgba(255,255,255,.14),transparent 40%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 3.9rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p.lead{font-size:1.02rem;color:#e3f0e9;max-width:38rem;margin-bottom:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a08;box-shadow:0 6px 18px rgba(217,139,58,.35)}
+.btn-primary:hover{background:#e79a4c;color:#2a1a08;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{background:rgba(12,32,24,.72);font-size:.82rem;color:#d7e8de;padding:.5rem .8rem}
+
+/* ---------- stats ---------- */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.5rem 0;text-align:center;
+}
+.stat-num{font-size:clamp(1.35rem,2.6vw,1.95rem);font-weight:800;color:var(--primary);letter-spacing:.01em}
+.stat-label{font-size:.86rem;color:var(--ink-soft)}
+
+/* ---------- section basics ---------- */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--primary);background:var(--primary-light);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.35;margin-bottom:.6rem}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.about-text p{margin-bottom:1rem;color:var(--ink-soft)}
+.about-text h3{font-size:1.1rem;margin:1.2rem 0 .5rem;color:var(--primary-dark)}
+.about-text ul{list-style:none;display:grid;gap:.55rem;margin-top:.4rem}
+.about-text li{padding-left:1.6rem;position:relative;color:var(--ink-soft);font-size:.96rem}
+.about-text li::before{
+  content:"";position:absolute;left:0;top:.58rem;width:.62rem;height:.62rem;
+  border-radius:50%;background:var(--accent);
+}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-media figcaption{font-size:.82rem;color:var(--ink-soft);background:#f0f6f2;padding:.55rem .85rem}
+
+/* ---------- cards / products ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d4c5}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--primary-dark)}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--primary-dark);
+  background:var(--primary-light);padding:.16rem .6rem;border-radius:6px;
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem}
+.like-btn,.fav-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;
+  transition:all .16s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:#8a5514}
+.like-btn[data-liked="true"]{background:var(--accent-light);border-color:var(--accent);color:#8a5514}
+.fav-btn[data-fav="true"]{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:1.6rem;border:1.5px dashed var(--line);border-radius:var(--radius);font-size:.94rem}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;position:relative;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step .no{
+  font-size:.82rem;font-weight:800;color:#fff;background:var(--primary);
+  width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem;color:var(--primary-dark)}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- news ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.25rem;display:grid;grid-template-columns:9rem 1fr;gap:1.2rem;align-items:start;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.news-item:hover{border-color:#b9d4c5;box-shadow:var(--shadow)}
+.news-date{font-size:.84rem;font-weight:700;color:var(--primary);letter-spacing:.03em}
+.news-date span{display:block;color:var(--ink-soft);font-weight:500;font-size:.8rem;margin-top:.15rem}
+.news-body h3{font-size:1.02rem;margin-bottom:.35rem;color:var(--primary-dark)}
+.news-body p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;line-height:1.6;
+}
+.faq-q:hover{background:#f4f9f6}
+.faq-q .ind{color:var(--primary);font-weight:800;transition:transform .2s ease;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .ind{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* ---------- contact / cta ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.contact-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.contact-card h3{font-size:1.1rem;color:var(--primary-dark);margin-bottom:.8rem}
+.contact-list{list-style:none;display:grid;gap:.7rem;font-size:.95rem;color:var(--ink-soft)}
+.contact-list strong{color:var(--ink);display:block;font-size:.82rem;letter-spacing:.06em;color:var(--primary)}
+.copy-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.cta-panel{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:2rem;text-align:center;
+}
+.cta-panel h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin-bottom:.7rem}
+.cta-panel p{color:#dcEBE2;font-size:.96rem;margin-bottom:1.2rem}
+.cta-panel .btn-primary{box-shadow:none}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  z-index:200;transition:transform .32s ease,opacity .32s ease;opacity:0;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:150;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(31,74,54,.35);
+  opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* ---------- footer ---------- */
+footer.site{background:#14301f;color:#c6d8cc;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.foot-grid ul{list-style:none;display:grid;gap:.4rem}
+.foot-grid a{color:#c6d8cc}
+.foot-grid a:hover{color:#fff}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand p{font-size:.88rem;color:#a9c1b1}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;text-align:center;font-size:.82rem;color:#9db4a4}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 3rem}
+  .hero-figure{max-width:34rem}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;flex-direction:column;align-items:stretch;
+    gap:.15rem;padding:.6rem 0 1rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.62rem .8rem;border-radius:10px}
+  .nav-bar{flex-wrap:wrap}
+  .nav-links{width:100%}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.7rem;padding:1.2rem 0}
+  section{padding:2.5rem 0}
+  .card-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cta-panel{padding:1.6rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true"></span>
+      91蘑菇制工厂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">工厂简介</a></li>
+      <li><a href="#products">产品与菌棒</a></li>
+      <li><a href="#process">培育流程</a></li>
+      <li><a href="#news">工厂动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系合作</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">91蘑菇制工厂：让每一朵菌菇<em>可溯源、可安心</em></h1>
+        <p class="lead">从菌种选育、菌棒制作到出菇管理与分级加工，91蘑菇制工厂以标准化车间与全程冷链，为餐饮、生鲜与家庭用户提供稳定的鲜菇供应与菌棒定制服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品与菌棒</a>
+          <a class="btn btn-ghost" href="#contact">预约参观与洽谈</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=1200&q=70" alt="91蘑菇制工厂标准化菇房内整齐排列的菌棒与新鲜菌菇" width="1200" height="900" loading="eager">
+        <figcaption>标准化菇房 · 恒温恒湿 · 分批出菇管理</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats" aria-label="工厂关键数据">
+    <div class="wrap stats-grid">
+      <div><div class="stat-num">12 年</div><div class="stat-label">菌菇培育经验</div></div>
+      <div><div class="stat-num">36 间</div><div class="stat-label">恒温出菇菇房</div></div>
+      <div><div class="stat-num">7 类</div><div class="stat-label">主栽菌菇品种</div></div>
+      <div><div class="stat-num">24 h</div><div class="stat-label">鲜菇冷链响应</div></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">工厂简介</span>
+        <h2 id="about-title">一座把菌菇当作长期事业来经营的制工厂</h2>
+        <p>91蘑菇制工厂围绕菌种、菌棒、出菇与加工四个环节建立自有体系，用可记录的批次管理，把菌菇从菇房送到餐桌。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>91蘑菇制工厂始建于城郊的食用菌产业带，最初只是一间做平菇菌棒的小作坊。十余年间，工厂逐步扩建出菌种室、拌料装袋线、灭菌室、接种间、恒温菇房与分级包装间，形成菌菇培育与蘑菇加工的完整链条。</p>
+          <p>我们把菌菇看作需要耐心对待的作物：原料配比、含水量、灭菌温度、接种环境、出菇期的光照与通风，每一环都会影响最终口感。因此，91蘑菇制工厂坚持批次留样与出库记录，让每一批鲜菇都有据可查。</p>
+          <h3>我们的坚持</h3>
+          <ul>
+            <li>菌种自留自繁，减少外购批次波动</li>
+            <li>培养料使用可追溯的农林副产物，配比公开</li>
+            <li>出菇菇房分区管理，避免交叉污染</li>
+            <li>鲜菇采后预冷，冷链配送保障新鲜度</li>
+          </ul>
+          <h3>我们所服务的对象</h3>
+          <p>连锁餐饮与火锅门店需要稳定的鲜菇规格与到货节奏；生鲜渠道看重分级与包装一致；家庭用户与研学团体则更关心菌棒好不好养、能不能看到生长过程。91蘑菇制工厂针对不同场景设置产品线，让菌菇的供应与体验各得其所。</p>
+        </div>
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=1000&q=70" alt="91蘑菇制工厂菌种室与培养料准备区域的工作场景" width="1000" height="800" loading="lazy">
+          <figcaption>菌种室与培养料准备区，是菌菇品质的起点</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">产品与菌棒</span>
+        <h2 id="products-title">鲜菇供应、菌棒定制与蘑菇制品</h2>
+        <p>按用途筛选：餐饮直供、家庭种植、加工原料。点击标签可快速过滤，卡片上可点赞与收藏。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="fresh" aria-pressed="false">鲜菇直供</button>
+        <button class="chip" data-filter="kit" aria-pressed="false">菌棒定制</button>
+        <button class="chip" data-filter="process" aria-pressed="false">蘑菇加工</button>
+        <button class="chip" data-filter="edu" aria-pressed="false">研学体验</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="fresh">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="91蘑菇制工厂餐饮直供的新鲜平菇分级装筐" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">鲜菇直供</span>
+            <h3>餐饮直供鲜平菇</h3>
+            <p>按门店用量分批采收，采后预冷并当日发出，适合火锅、小炒与汤品类门店使用，规格可按筐或按袋约定。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">👍 点赞 <span class="like-num">128</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kit">
+          <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=800&q=70" alt="91蘑菇制工厂出品的家庭种植菌棒套装含喷壶与说明卡" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">菌棒定制</span>
+            <h3>家庭种植菌棒套装</h3>
+            <p>已接种、已走菌的菌棒配喷壶与养护卡，放在阳台阴凉处即可等待出菇，适合亲子观察与自然课堂使用。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">👍 点赞 <span class="like-num">246</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="process">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="91蘑菇制工厂蘑菇加工车间内的烘干与分级作业" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">蘑菇加工</span>
+            <h3>烘干菌菇与即食制品</h3>
+            <p>低温慢烘保留香气，按整朵、切片分级，适合礼品组合、调味原料与餐饮后厨备货，提供独立小包装方案。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">👍 点赞 <span class="like-num">97</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fresh">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="91蘑菇制工厂鲜菇供应中的香菇与配菜组合展示" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">鲜菇直供</span>
+            <h3>鲜香菇与混合菌菇箱</h3>
+            <p>香菇、蟹味菇与白玉菇组合成箱，适合社区团购与生鲜门店陈列，按周排产，支持按时段送达。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">👍 点赞 <span class="like-num">173</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kit">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="91蘑菇制工厂菌棒定制生产线上整齐码放的待发货菌棒" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">菌棒定制</span>
+            <h3>批量菌棒代工与贴牌</h3>
+            <p>为农场、学校与品牌客户提供配方协商、袋型选择与贴牌生产，支持分批交付并附出菇管理要点。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">👍 点赞 <span class="like-num">88</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="edu">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=70" alt="91蘑菇制工厂研学活动中学员观察菌菇生长过程" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">研学体验</span>
+            <h3>菌菇主题研学参观</h3>
+            <p>走进菇房观察菌丝与子实体变化，了解菌棒制作与灭菌流程，结束后可带走一份属于自己的菌棒。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">👍 点赞 <span class="like-num">211</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>该分类下暂时没有更多内容，换个标签看看其他菌菇产品。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">培育流程</span>
+        <h2 id="process-title">从培养料到成品菇的四个关键阶段</h2>
+        <p>91蘑菇制工厂把菌菇培育拆成可管理的节点，每个节点都有明确的控制点与记录。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="no">1</div>
+          <h3>配料与装袋</h3>
+          <p>以木屑、玉米芯等副产物为主料，按品种调整碳氮比与含水量，装袋后控制袋重与松紧，保证菌丝有均匀的生长空间。</p>
+        </div>
+        <div class="step">
+          <div class="no">2</div>
+          <h3>灭菌与接种</h3>
+          <p>高温灭菌彻底杀灭杂菌，冷却后在洁净环境中接种。接种间的洁净度与操作规范，直接决定后续出菇是否整齐。</p>
+        </div>
+        <div class="step">
+          <div class="no">3</div>
+          <h3>走菌与催蕾</h3>
+          <p>恒温暗培养让菌丝满袋，再通过温差、湿度与通风的调节促使菇蕾形成。此阶段是决定产量与菇型的关键窗口。</p>
+        </div>
+        <div class="step">
+          <div class="no">4</div>
+          <h3>采收与预冷</h3>
+          <p>按成熟度分批采收，轻拿轻放减少破损，采后快速预冷并进入冷链，尽可能把鲜度留在菇体里。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">工厂动态</span>
+        <h2 id="news-title">菌菇行业资讯与91蘑菇制工厂近期记录</h2>
+        <p>关于菌菇培育、蘑菇加工与消费趋势的观察，以及工厂内部的日常更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026-11-26<span>工厂记录</span></div>
+          <div class="news-body">
+            <h3>冬季菇房湿度管理方案完成调整</h3>
+            <p>气温下降后，菇房内外温差加大，91蘑菇制工厂对喷雾时段与通风频率做了重新编排，避免菇体表面长时间结露，同时保证香菇菇型紧实。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-08<span>行业观察</span></div>
+          <div class="news-body">
+            <h3>家庭种植菌棒需求持续增长</h3>
+            <p>越来越多的家庭把菌棒当作亲子自然教育的小项目。91蘑菇制工厂在菌棒包装里加入了更清晰的养护说明，并针对阳台环境调整了喷水建议。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-10-19<span>合作动态</span></div>
+          <div class="news-body">
+            <h3>与本地餐饮门店完成鲜菇直供季度排产</h3>
+            <p>根据门店菜单变化，91蘑菇制工厂对平菇与蟹味菇的供应比例做了调整，采用按周排产、按日到货的方式，减少门店库存压力。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-09-30<span>技术分享</span></div>
+          <div class="news-body">
+            <h3>菌棒出菇不均？先检查这三件事</h3>
+            <p>出菇不整齐常见于光照不均、袋口开口过大与环境湿度过低。91蘑菇制工厂建议家庭种植者先固定摆放位置，再根据菇蕾出现情况微调。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于菌棒、鲜菇与参观的常见疑问</h2>
+        <p>点击问题展开答案，如需更多信息可联系91蘑菇制工厂的客服。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家庭菌棒收到后多久能出菇？<span class="ind">+</span></button>
+          <div class="faq-a">一般收到时菌丝已经走满，放在阴凉通风处，按说明少量喷水保持表面湿润，多数品种在一到两周内可以看到菇蕾。气温偏低时会稍慢，属于正常现象。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鲜菇供应支持小批量起订吗？<span class="ind">+</span></button>
+          <div class="faq-a">91蘑菇制工厂对餐饮与生鲜渠道设有不同的起订标准，小批量可以先从固定单品的标准箱开始，后续根据销量再调整品种与频次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菌棒可以贴自己的品牌吗？<span class="ind">+</span></button>
+          <div class="faq-a">可以。提供配方协商、袋型选择与包装贴牌，工厂会按约定分批交付。建议提前沟通出菇品种与交付时间，以便安排走菌周期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">研学参观适合什么年龄段？<span class="ind">+</span></button>
+          <div class="faq-a">小学阶段以上的孩子理解起来比较轻松。参观会走进菇房与制作区域，建议穿着便于行走的鞋子，并听从现场引导，不要随意触摸未开放的菌棒。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鲜菇配送到货后如何保存？<span class="ind">+</span></button>
+          <div class="faq-a">建议拆袋后放入冰箱冷藏，并用透气纸袋盛装，避免长时间密封导致水汽积聚。香菇与平菇都不宜清洗后存放，食用前再处理更合适。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">联系合作</span>
+        <h2 id="contact-title">与91蘑菇制工厂建立菌菇供应合作</h2>
+        <p>无论是餐饮直供、菌棒定制还是研学参观，都欢迎先来工厂看看菇房再谈细节。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>工厂信息</h3>
+          <ul class="contact-list">
+            <li><strong>工厂名称</strong>91蘑菇制工厂</li>
+            <li><strong>主营方向</strong>菌菇培育、鲜菇供应、菌棒定制、蘑菇加工</li>
+            <li><strong>到访方式</strong>需提前预约，工厂会安排人员陪同参观</li>
+            <li><strong>合作时段</strong>周一至周六 08:30–17:30</li>
+          </ul>
+          <div class="copy-row">
+            <button class="btn btn-primary" id="copyBtn">复制联系方式</button>
+            <button class="btn" id="shareBtn" style="border-color:var(--line);color:var(--ink-soft);background:#fff">分享本页</button>
+          </div>
+        </div>
+        <div class="cta-panel">
+          <h2>让稳定菌菇供应成为你的日常</h2>
+          <p>从试单到长期排产，91蘑菇制工厂会按你的用量与节奏安排出菇计划，减少临时缺货与品质波动。</p>
+          <a class="btn btn-primary" href="#products">回到产品与菌棒</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>91蘑菇制工厂</a>
+        <p>专注菌菇培育与蘑菇加工，以批次管理守护鲜菇品质，为餐饮、生鲜与家庭用户提供稳定的菌菇供应与菌棒定制服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">工厂简介</a></li>
+          <li><a href="#products">产品与菌棒</a></li>
+          <li><a href="#process">培育流程</a></li>
+          <li><a href="#news">工厂动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系合作</a></li>
+          <li><a href="#products">鲜菇供应</a></li>
+          <li><a href="#products">菌棒定制</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 91蘑菇制工厂 · 菌菇培育与蘑菇加工 · 内容仅用于品牌展示</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.hidden = visible > 0;
+      showToast(f === 'all' ? '已显示全部内容' : '已筛选：' + chip.textContent);
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(liked){ n -= 1; } else { n += 1; }
+      numEl.textContent = n;
+      btn.setAttribute('data-liked', liked ? 'false' : 'true');
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      showToast(liked ? '已取消点赞' : '感谢点赞，已记录');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.getAttribute('data-fav') === 'true';
+      btn.setAttribute('data-fav', fav ? 'false' : 'true');
+      btn.setAttribute('aria-pressed', fav ? 'false' : 'true');
+      btn.textContent = fav ? '☆ 收藏' : '★ 已收藏';
+      showToast(fav ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var ans = q.nextElementSibling;
+      if(ans){ ans.classList.toggle('open', !expanded); }
+    });
+  });
+
+  /* 复制联系方式 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = '91蘑菇制工厂 · 菌菇培育与蘑菇加工 · 合作请预约到访';
+    function done(){ showToast('联系方式已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '91蘑菇制工厂 · 菌菇培育与蘑菇加工', url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制浏览器地址分享给同事或朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "91蘑菇制工厂",
+      "description": "91蘑菇制工厂专注菌菇培育、鲜菇供应与蘑菇制品加工，提供菌棒定制与研学参观服务。",
+      "url": "https://www.example.com/",
+      "foundingDate": "2014",
+      "knowsAbout": ["菌菇培育", "鲜菇供应", "菌棒定制", "蘑菇加工"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "91蘑菇制工厂",
+      "url": "https://www.example.com/",
+      "inLanguage": "zh-CN",
+      "description": "91蘑菇制工厂官方网站，介绍菌菇培育基地、鲜菇供应、菌棒定制与蘑菇加工服务。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "家庭菌棒收到后多久能出菇？",
+          "acceptedAnswer": {"@type":"Answer","text":"一般收到时菌丝已经走满，放在阴凉通风处按说明少量喷水，多数品种在一到两周内可以看到菇蕾。"}
+        },
+        {
+          "@type": "Question",
+          "name": "鲜菇供应支持小批量起订吗？",
+          "acceptedAnswer": {"@type":"Answer","text":"91蘑菇制工厂对餐饮与生鲜渠道设有不同起订标准，可先从固定单品的标准箱开始，再根据销量调整。"}
+        },
+        {
+          "@type": "Question",
+          "name": "菌棒可以贴自己的品牌吗？",
+          "acceptedAnswer": {"@type":"Answer","text":"可以，提供配方协商、袋型选择与包装贴牌，并按约定分批交付。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
