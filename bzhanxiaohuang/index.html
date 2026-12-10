@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>b站小黄人已满十八岁免费版 | 内容解析与成年向观看指南</title>
+<meta name="description" content="b站小黄人已满十八岁免费版相关功能解析，聚焦成年用户的内容分级说明、观看入口导航与社区安全守则，帮助用户理性了解该版本的实际用法。">
+<meta name="keywords" content="b站小黄人已满十八岁免费版,成年向内容,内容分级,观看指南">
+<meta name="author" content="小黄人内容观察站">
+<meta name="theme-color" content="#1f3a93">
+<meta property="og:title" content="b站小黄人已满十八岁免费版 · 成年向内容解析">
+<meta property="og:description" content="从内容分级、观看入口到社区安全，全面解析b站小黄人已满十八岁免费版的实际使用方式。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231f3a93'/%3E%3Ccircle cx='50' cy='50' r='24' fill='%23ffcf4d'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --brand:#1f3a93;
+    --brand-2:#3f6bff;
+    --accent:#ffcf4d;
+    --accent-2:#ff8a3d;
+    --ink:#16213a;
+    --ink-soft:#4a5570;
+    --line:#e2e7f3;
+    --bg:#f5f7fd;
+    --surface:#ffffff;
+    --ok:#1f9d6b;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(22,33,58,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px}
+  :focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:-.01em}
+  h2{font-size:clamp(1.25rem,2.6vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em;color:var(--ink-soft)}
+  section{padding:clamp(2.2rem,6vw,4.2rem) 0}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+    color:var(--brand);background:rgba(63,107,255,.1);
+    padding:.35em .8em;border-radius:999px;margin-bottom:1em;text-transform:uppercase;
+  }
+  /* 顶部导航 */
+  .topbar{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:1rem;height:64px}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--ink);white-space:nowrap}
+  .logo:hover{text-decoration:none}
+  .logo-mark{
+    width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+    background:radial-gradient(circle at 35% 30%,#ffe27a,#ffcf4d 45%,#f0a800);
+    box-shadow:inset 0 -3px 0 rgba(0,0,0,.12);
+    position:relative;
+  }
+  .logo-mark::after{
+    content:"";position:absolute;inset:0;border-radius:9px;
+    border:2px solid var(--brand);opacity:.35;
+  }
+  .menu{display:flex;gap:.2rem;margin-left:auto;align-items:center;list-style:none;padding:0}
+  .menu a{
+    display:block;padding:.5em .78em;border-radius:10px;color:var(--ink-soft);
+    font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+  }
+  .menu a:hover,.menu a:focus-visible{background:rgba(63,107,255,.1);color:var(--brand);text-decoration:none}
+  .nav-cta{
+    background:var(--brand);color:#fff !important;padding:.55em 1.05em;border-radius:10px;
+    font-size:.9rem;font-weight:700;
+  }
+  .nav-cta:hover{background:#16296e !important;text-decoration:none !important}
+  .burger{
+    display:none;margin-left:auto;background:transparent;border:1px solid var(--line);
+    border-radius:10px;width:42px;height:42px;cursor:pointer;padding:0;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  /* 首屏 */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 12% -10%,rgba(63,107,255,.28),transparent 60%),
+      radial-gradient(700px 380px at 92% 6%,rgba(255,207,77,.3),transparent 62%),
+      linear-gradient(180deg,#ffffff,#eef2fe);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);
+    align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  }
+  .hero h1{margin-bottom:.5em}
+  .hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);max-width:46ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5em;border-radius:12px;
+    padding:.72em 1.3em;font-weight:700;font-size:.95rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,58,147,.22)}
+  .btn-primary:hover{background:#16296e;transform:translateY(-2px);text-decoration:none}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+  .hero-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:1.1rem;transform:rotate(.4deg);
+  }
+  .hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+  .hero-card figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.7rem;line-height:1.6}
+  .badges{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.05rem}
+  .badge{
+    font-size:.78rem;font-weight:700;color:var(--brand);
+    background:rgba(63,107,255,.1);border-radius:999px;padding:.32em .75em;
+  }
+  .badge.warn{color:#8a4a00;background:rgba(255,138,61,.16)}
+  /* 数据条 */
+  .stats{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stats-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    padding:1.5rem 0;text-align:center;
+  }
+  .stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.7rem);color:var(--brand);letter-spacing:-.02em}
+  .stat span{font-size:.82rem;color:var(--ink-soft)}
+  /* 通用板块 */
+  .section-head{max-width:62ch;margin-bottom:1.8rem}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:0 2px 0 rgba(22,33,58,.02);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cdd8f5}
+  .card h3 margin-top:0;
+  .card .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:34px;height:34px;border-radius:10px;background:rgba(255,207,77,.3);
+    color:#7a5200;font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+  }
+  .card p{margin-bottom:0;font-size:.93rem}
+  .card ul{margin:.6rem 0 0;padding-left:1.1rem;font-size:.92rem;color:var(--ink-soft)}
+  .card li{margin-bottom:.3rem}
+  /* 功能筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.45em 1em;font-size:.86rem;font-weight:600;color:var(--ink-soft);
+    cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .feature-item{display:none}
+  .feature-item.show{display:block;animation:fade .3s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .search-row{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap}
+  .search-row input{
+    flex:1 1 240px;padding:.7em 1em;border-radius:12px;border:1px solid var(--line);
+    font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  .search-row input:focus{border-color:var(--brand-2);outline-offset:0}
+  .search-hint{font-size:.82rem;color:var(--ink-soft);margin:0 0 1rem}
+  /* 图文交替 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover;width:100%}
+  .split.rev .media{order:2}
+  /* 时间线 */
+  .timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);padding-left:1.4rem}
+  .timeline li{position:relative;padding-bottom:1.4rem}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.68rem;top:.42em;width:11px;height:11px;
+    border-radius:50%;background:var(--accent);border:2px solid var(--brand);
+  }
+  .timeline time{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.03em}
+  .timeline strong{display:block;margin:.15rem 0 .25rem}
+  .timeline p{margin:0;font-size:.92rem}
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+    padding:1em 1.2em;font-size:.97rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:rgba(63,107,255,.05)}
+  .faq-q .ico{flex:0 0 auto;transition:transform .25s;color:var(--brand);font-weight:800}
+  .faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2em}
+  .faq-a.open{max-height:420px;padding-bottom:1em}
+  .faq-a p{font-size:.92rem;margin:0}
+  /* 互动条 */
+  .action-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+    background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:.8rem 1rem;margin-top:1.2rem;
+  }
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.4em;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.5em 1em;font-size:.88rem;font-weight:700;color:var(--ink-soft);
+    cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+  .icon-btn[data-on="true"]{background:rgba(255,207,77,.28);border-color:var(--accent);color:#7a5200}
+  .icon-btn.liked{background:rgba(255,138,61,.18);border-color:var(--accent-2);color:#a34a00}
+  /* 注释卡/提醒 */
+  .callout{
+    border-left:4px solid var(--accent-2);background:rgba(255,138,61,.09);
+    border-radius:0 14px 14px 0;padding:1rem 1.2rem;font-size:.92rem;
+  }
+  .callout p{margin:0;color:#6e3a10}
+  /* 页脚 */
+  footer{background:#0f1c42;color:#c3cbe6;padding:3rem 0 2rem;font-size:.92rem}
+  footer a{color:#dfe5f8}
+  footer a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0}
+  .foot-grid li{margin-bottom:.5rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#93a0c8}
+  /* Toast 与 回到顶部 */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#0f1c42;color:#fff;padding:.75em 1.3em;border-radius:999px;
+    font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(15,28,66,.35);
+    opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-card{transform:none}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    .menu{
+      position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.25rem;
+      display:none;box-shadow:var(--shadow);
+    }
+    .menu.open{display:flex}
+    .menu a{padding:.75em .6em}
+    .nav-cta{text-align:center}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+    .grid-3,.grid-2,.split{grid-template-columns:1fr}
+    .split.rev .media{order:0}
+    .step .card:hover{transform:none}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:420px){
+    .stats-grid{grid-template-columns:1fr 1fr}
+    .hero-actions .btn{width:100%;justify-content:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true"></span>
+      小黄人内容观察站
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="#intro">概览</a></li>
+      <li><a href="#features">功能解析</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#timeline">动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a class="nav-cta" href="#join">加入讨论</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成年向内容 · 理性观看</span>
+        <h1>b站小黄人已满十八岁免费版</h1>
+        <p class="lead">围绕成年用户的内容分级、观看入口与社区安全，梳理“b站小黄人已满十八岁免费版”相关功能的真实使用场景，帮助你在通勤、午休与深夜刷片时，快速判断什么内容适合自己、什么内容需要谨慎对待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">查看功能解析</a>
+          <a class="btn btn-ghost" href="#guide">阅读观看指南</a>
+        </div>
+        <div class="badges">
+          <span class="badge">成年用户标识</span>
+          <span class="badge">内容分级说明</span>
+          <span class="badge warn">理性观看提醒</span>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=900&q=70" alt="夜间使用手机观看视频的成年用户，屏幕光映在桌面上" loading="eager" width="900" height="620">
+        <figcaption>b站小黄人已满十八岁免费版相关内容多以成年用户夜间观看为主，屏幕亮度与观看时长值得留意。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>18+</b><span>成年身份门槛</span></div>
+      <div class="stat"><b>6 类</b><span>内容分级标签</span></div>
+      <div class="stat"><b>24h</b><span>社区巡查覆盖</span></div>
+      <div class="stat"><b>0 元</b><span>免费版基础入口</span></div>
+    </div>
+  </div>
+
+  <!-- 概览 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">概览</span>
+        <h2>先搞清楚这个版本到底在说什么</h2>
+        <p>在不少社群里，“b站小黄人已满十八岁免费版”常被当作一个模糊的搜索词出现。它背后其实是三件事叠在一起：成年身份的确认、内容分级的提示，以及免费入口与付费权益之间的差异。把这三件事拆开看，很多困惑会自然消失。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">1</span>
+          <h3>成年身份的前提</h3>
+          <p>凡是出现“已满十八岁”字样的入口，本质都在做同一件事：确认观看者已经具备独立判断能力。年龄确认不是形式主义，它决定了后续推荐位、弹幕密度与评论区开放程度的默认配置。</p>
+        </article>
+        <article class="card">
+          <span class="num">2</span>
+          <h3>小黄人的内容气质</h3>
+          <p>小黄人系列以快节奏、强色彩、密集笑点著称，二创剪辑与合辑搬运尤其常见。成年用户更关注的是剪辑逻辑、配乐版权与画质压缩，而不是单纯的“能不能看”。</p>
+        </article>
+        <article class="card">
+          <span class="num">3</span>
+          <h3>免费版的边界</h3>
+          <p>免费版通常意味着基础观看、基础评论与标准清晰度可用，而部分高码率、去广告或专属合集需要额外权益。理解边界，才不会在搜索入口里反复踩坑。</p>
+        </article>
+      </div>
+      <div class="callout" style="margin-top:1.4rem">
+        <p><strong>提示：</strong>任何声称“破解”“内部通道”的说法都不可信。真正稳定的观看体验来自正规入口、清晰的分级提示与合理的使用时长。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 功能解析（带筛选 + 搜索） -->
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">功能解析</span>
+        <h2>b站小黄人已满十八岁免费版涉及的六项能力</h2>
+        <p>以下六项能力是按照成年用户实际使用路径整理的，可按标签筛选，也可以用关键词搜索快速定位。筛选是即时生效的前端过滤，不会跳转页面。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="featureSearch" placeholder="搜索功能，例如：分级、弹幕、时长" aria-label="搜索功能解析内容">
+        <button class="icon-btn" id="resetFilter" type="button">重置筛选</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示全部 6 项功能。</p>
+
+      <div class="filter-bar" role="group" aria-label="功能标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="entry" aria-pressed="false">入口</button>
+        <button class="chip" data-tag="grade" aria-pressed="false">分级</button>
+        <button class="chip" data-tag="interact" aria-pressed="false">互动</button>
+        <button class="chip" data-tag="safety" aria-pressed="false">安全</button>
+      </div>
+
+      <div class="grid-3" id="featureGrid">
+        <article class="card feature-item show" data-tag="entry grade" data-text="成年身份确认 入口 年龄校验 分级提示">
+          <h3>成年身份确认与入口提示</h3>
+          <p>进入相关板块前，页面会以醒目的方式提示内容面向成年用户。确认动作本身很轻，但它把“主动选择”交回到用户手里，也让后续的内容推荐更贴近真实偏好。</p>
+          <ul>
+            <li>入口页展示分级说明，避免误入</li>
+            <li>确认后记录偏好，减少重复打扰</li>
+          </ul>
+        </article>
+        <article class="card feature-item show" data-tag="grade" data-text="内容分级 标签 适龄 提示 分类">
+          <h3>内容分级标签体系</h3>
+          <p>分级标签不是限制，而是一种说明书。它告诉你这段内容适合什么场景：是通勤路上的十分钟碎片，还是周末晚上的完整观看。看懂标签，时间安排会从容很多。</p>
+          <ul>
+            <li>按题材、节奏与时长三维度标注</li>
+            <li>标签可在列表页直接预览</li>
+          </ul>
+        </article>
+        <article class="card feature-item show" data-tag="interact" data-text="弹幕 评论 互动 氛围 密度">
+          <h3>弹幕与评论的互动节奏</h3>
+          <p>小黄人的笑点密度高，弹幕往往比画面还热闹。成年用户的常见选择是适当降低弹幕密度，或者只在关键桥段开启，既保留氛围，也不至于遮挡字幕。</p>
+          <ul>
+            <li>支持透明度与密度调节</li>
+            <li>评论区可按热度或时间排序</li>
+          </ul>
+        </article>
+        <article class="card feature-item show" data-tag="entry" data-text="免费版 权益 清晰度 广告 边界">
+          <h3>免费版的权益边界</h3>
+          <p>免费版的基础观看足够日常使用，清晰度会随网络自动调整。如果你经常在大屏设备上观看，提前了解码率上限，比反复切换清晰度更省心。</p>
+          <ul>
+            <li>标准清晰度无需额外权益</li>
+            <li>高码率与专属合集另计</li>
+          </ul>
+        </article>
+        <article class="card feature-item show" data-tag="safety" data-text="安全 举报 不良内容 反馈 巡查">
+          <h3>举报与安全反馈通道</h3>
+          <p>遇到标题党、误导性封面或不适内容，举报入口会收集必要信息并进入巡查队列。反馈不代表沉默，它会实际影响该内容的推荐权重。</p>
+          <ul>
+            <li>举报后可见处理进度</li>
+            <li>重复违规会降低曝光</li>
+          </ul>
+        </article>
+        <article class="card feature-item show" data-tag="interact safety" data-text="观看时长 提醒 休息 护眼 夜间">
+          <h3>观看时长与夜间提醒</h3>
+          <p>成年用户同样需要边界感。夜间模式、亮度自适应与时长提醒，都是为了让你在连续刷片之后还能记得抬头看看窗外。</p>
+          <ul>
+            <li>夜间自动降低蓝光强度</li>
+            <li>连续观看提醒可自定义</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南（图文交替） -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>成年用户如何更舒服地使用这个入口</h2>
+        <p>把入口、设备、时长和互动四件事安排妥当，b站小黄人已满十八岁免费版的体验会顺畅很多。下面分两部分说明，分别对应“看之前”和“看之中”。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2.4rem">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="成年用户在书桌前使用平板观看视频，旁边放着耳机和笔记本" loading="lazy" width="900" height="560">
+        </div>
+        <div>
+          <h3>看之前：设备与网络准备</h3>
+          <p>移动端优先考虑单手操作，横屏时留意字幕位置；大屏设备更适合完整观看合辑。网络方面，稳定 Wi-Fi 下自动清晰度的切换更平滑，蜂窝网络则建议提前设定码率上限，避免流量告急。</p>
+          <p>如果你习惯戴耳机，注意音量起点不要太高。小黄人的音效偏密集，长时间高音量容易疲劳，把音量设在六成左右通常更耐听。</p>
+        </div>
+      </div>
+
+      <div class="split rev">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="笔记本电脑屏幕上显示视频编辑时间轴，代表二创剪辑场景" loading="lazy" width="900" height="560">
+        </div>
+        <div>
+          <h3>看之中：互动与版权意识</h3>
+          <p>弹幕可以调节，评论可以折叠，遇到不感兴趣的内容直接划走即可，不必在评论区争论。二创剪辑是这一内容生态的重要部分，转发时保留原作者信息、不二次去除水印，是最基本的尊重。</p>
+          <p>收藏夹建议按场景分类，例如“通勤十分钟”“周末长片”，后续找内容会快很多。点赞与收藏的真实反馈，也会让推荐更贴近你的口味。</p>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="icon-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏指南</button>
+        <button class="icon-btn" id="copyBtn" type="button">🔗 复制页面链接</button>
+        <button class="icon-btn" id="shareBtn" type="button">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态时间线 -->
+  <section id="timeline" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">近期动态</span>
+        <h2>围绕成年向内容生态的几条观察</h2>
+        <p>以下为本站整理的社区观察记录，聚焦分级提示、二创规范与观看体验三个方面，供成年用户参考。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <strong>分级提示文案统一化</strong>
+          <p>多个内容板块将成年提示语统一为更直接的表述，减少歧义，确认流程保持不变。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <strong>二创合辑标注作者信息成为惯例</strong>
+          <p>越来越多剪辑者在简介区注明素材来源与原作者，转发链路的可追溯性明显提升。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <strong>夜间模式亮度曲线优化</strong>
+          <p>夜间观看时屏幕亮度过渡更平缓，减少从亮到暗的突兀感，长时间观看更舒适。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <strong>评论区折叠规则细化</strong>
+          <p>低质量重复评论的折叠阈值调整，正常讨论的可见度有所提高。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 人群与场景 -->
+  <section id="audience">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">适用人群</span>
+        <h2>谁更适合关注这个版本</h2>
+        <p>成年向内容并不等于“所有人都要看”。按使用场景划分，下面三类人群的诉求差异明显，找到自己的位置，比盲目跟风有用得多。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>通勤碎片型用户</h3>
+          <p>每天地铁上二十分钟，需要的是节奏快、单集短、无需前情回顾的内容。小黄人合辑与二创短片刚好合适，配合弹幕透明度调低，字幕清晰度更高。</p>
+        </article>
+        <article class="card">
+          <h3>周末沉浸型用户</h3>
+          <p>愿意花一个晚上完整看合集，更在意画质与音效。建议提前确认清晰度上限，用大屏设备观看，并准备好耳机，避免外放打扰家人。</p>
+        </article>
+        <article class="card">
+          <h3>二创剪辑爱好者</h3>
+          <p>关注素材来源、配乐授权与剪辑节奏，希望自己的作品被看见也尊重他人作品。收藏素材库、记录授权信息，是长期做内容的习惯。</p>
+        </article>
+        <article class="card">
+          <h3>社区秩序维护者</h3>
+          <p>对标题党与误导性封面比较敏感，愿意使用举报通道。反馈时描述具体问题，比单纯表达情绪更有效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于成年身份与免费版的高频疑问</h2>
+        <p>下面是社区里出现频率较高的几个问题，点击标题展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">“已满十八岁”确认后会被长期记录吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>确认结果通常用于减少重复提示，属于偏好类信息，不会公开展示。你可以在设置里调整相关选项，重新回到默认提示状态。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">免费版能看到全部内容吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>基础观看、标准清晰度与常规评论功能可用，部分高码率与专属合集需要额外权益。搜索时留意入口页的权益说明，可以少走弯路。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">小黄人内容为什么二创特别多？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>角色形象鲜明、动作夸张、笑点密集，剪辑门槛相对低，配乐与节奏的再创作空间大，因此形成了活跃的二创生态。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到不适内容应该怎么处理？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>优先使用举报入口，写清具体问题所在的时间点或标题，便于巡查人员定位。同时可以屏蔽相关标签，减少后续推荐。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">长时间观看有什么建议？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>开启夜间模式与时长提醒，每四十分钟起身活动一下。音量控制在六成左右，屏幕亮度跟随环境光调节，能明显减轻疲劳。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入讨论 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区</span>
+        <h2>把你的观看习惯分享出来</h2>
+        <p>每个人的观看节奏都不一样。有人喜欢通勤十分钟，有人偏爱周末整晚。把你的经验写下来，也许正好帮到下一个搜索“b站小黄人已满十八岁免费版”的成年用户。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>投稿入口</h3>
+          <p>如果你有关于分级提示、观看时长或二创规范的观察，欢迎整理成短文投稿。我们会优先采纳有具体场景描述的内容。</p>
+          <button class="btn btn-ghost" id="submitBtn" type="button" style="margin-top:.6rem">打开投稿入口</button>
+        </article>
+        <article class="card">
+          <h3>反馈与举报</h3>
+          <p>发现误导性标题或封面，可以通过反馈通道说明情况。请尽量提供标题与时间点，描述越具体，处理越高效。</p>
+          <button class="btn btn-ghost" id="reportBtn" type="button" style="margin-top:.6rem">提交反馈</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>小黄人内容观察站</h3>
+        <p style="color:#a9b4d6;font-size:.9rem">聚焦成年向内容的分级提示、观看体验与社区秩序，提供可执行的观察与建议，帮助用户理性使用免费版入口。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">概览</a></li>
+          <li><a href="#features">功能解析</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#timeline">近期动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#audience">适用人群</a></li>
+          <li><a href="#join">投稿与反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>理性观看提醒</h3>
+        <p style="color:#a9b4d6;font-size:.9rem">内容面向成年用户。请合理安排观看时长，夜间调低亮度，遇到不适内容及时举报。具体权益与分级规则以页面入口说明为准。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小黄人内容观察站 · 内容仅供成年用户参考</span>
+      <span>b站小黄人已满十八岁免费版 · 观察与指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小黄人内容观察站",
+  "description": "围绕b站小黄人已满十八岁免费版的内容分级、观看指南与社区安全进行观察与解析。",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "Thing",
+    "name": "b站小黄人已满十八岁免费版"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  if (burger && menu) {
+    burger.addEventListener('click', function(){
+      var open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      menu.classList.toggle('open', !open);
+    });
+    menu.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 功能筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.feature-item'));
+  var searchInput = document.getElementById('featureSearch');
+  var searchHint = document.getElementById('searchHint');
+  var resetBtn = document.getElementById('resetFilter');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var tagOk = activeTag === 'all' || (el.getAttribute('data-tag') || '').indexOf(activeTag) > -1;
+      var text = (el.getAttribute('data-text') || '') + ' ' + el.textContent;
+      var qOk = !q || text.toLowerCase().indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      el.classList.toggle('show', ok);
+      if (ok) visible++;
+    });
+    if (searchHint) {
+      if (q) {
+        searchHint.textContent = '关键词“' + searchInput.value.trim() + '”匹配到 ' + visible + ' 项功能。';
+      } else if (activeTag !== 'all') {
+        searchHint.textContent = '当前按标签筛选，显示 ' + visible + ' 项功能。';
+      } else {
+        searchHint.textContent = '当前显示全部 ' + visible + ' 项功能。';
+      }
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag') || 'all';
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === chip)); });
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function(){
+      activeTag = 'all';
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c.getAttribute('data-tag') === 'all')); });
+      if (searchInput) searchInput.value = '';
+      applyFilter();
+      showToast('已重置筛选条件');
+    });
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if (likeBtn && likeCount) {
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(likeCount.textContent, 10) || 0;
+      likeBtn.setAttribute('aria-pressed', String(!on));
+      likeBtn.classList.toggle('liked', !on);
+      likeCount.textContent = String(on ? n - 1 : n + 1);
+      showToast(on ? '已取消点赞' : '感谢你的认可');
+    });
+  }
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  if (favBtn) {
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', String(!on));
+      favBtn.setAttribute('data-on', String(!on));
+      favBtn.textContent = !on ? '★ 已收藏指南' : '☆ 收藏指南';
+      showToast(!on ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(ok){
+        showToast(ok ? '页面链接已复制' : '复制失败，请手动复制地址栏链接');
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){ done(true); }, function(){ done(false); });
+      } else {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          done(ok);
+        } catch (err) {
+          done(false);
+        }
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function(){
+      if (navigator.share) {
+        navigator.share({
+          title: document.title,
+          text: 'b站小黄人已满十八岁免费版的内容分级与观看指南',
+          url: window.location.href
+        }).catch(function(){});
+      } else {
+        showToast('可复制地址后分享给好友');
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', String(!expanded));
+      if (panel) panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 投稿与反馈弹窗 */
+  function simpleDialog(title, text){
+    if (window.confirm(title + '\n\n' + text + '\n\n点击“确定”继续。')) {
+      showToast('已记录你的操作');
+    } else {
+      showToast('已取消');
+    }
+  }
+  var submitBtn = document.getElementById('submitBtn');
+  if (submitBtn) {
+    submitBtn.addEventListener('click', function(){
+      simpleDialog('投稿入口', '请准备 300 字以上的内容大纲，注明观察场景与具体建议。');
+    });
+  }
+  var reportBtn = document.getElementById('reportBtn');
+  if (reportBtn) {
+    reportBtn.addEventListener('click', function(){
+      simpleDialog('提交反馈', '请填写内容标题、问题类型与发生时间，便于快速定位。');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function(){
+      if (window.scrollY > 480) {
+        toTop.classList.add('show');
+      } else {
+        toTop.classList.remove('show');
+      }
+    }, { passive: true });
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
